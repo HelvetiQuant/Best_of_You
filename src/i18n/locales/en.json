@@ -1,0 +1,41 @@
+{
+  "appName": "Natalia Learn",
+  "categories": {
+    "animals": "Animals",
+    "transport": "Transport",
+    "food": "Food",
+    "home": "Home",
+    "emotions": "Emotions"
+  },
+  "buttons": {
+    "back": "Back",
+    "next": "Next",
+    "replay": "Play Again",
+    "home": "Home",
+    "settings": "Settings",
+    "help": "Help",
+    "audio": "Audio",
+    "continue": "Continue"
+  },
+  "game": {
+    "helpLevels": {
+      "imageOnly": "Look at the picture",
+      "imageAudio": "Listen and look",
+      "highlightNode": "Find the highlighted word",
+      "suggestWord": "The next word is...",
+      "showSentence": "The complete sentence is"
+    },
+    "success": "Great job!",
+    "tryAgain": "Try again",
+    "complete": "Sentence complete!"
+  },
+  "settings": {
+    "language": "Language",
+    "english": "English",
+    "italian": "Italian",
+    "difficulty": "Difficulty Level",
+    "helpLevel": "Help Level",
+    "sound": "Sound Effects",
+    "haptics": "Vibrations"
+  }
+}
